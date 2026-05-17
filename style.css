@@ -1,0 +1,121 @@
+/* h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+#outer{
+    font-size: 25px;
+}
+#inner{ font-size: 10px;} */
+
+/* div{
+    height: 100px;
+    width:100px;
+    border-radius: 50%;
+    background-color:green;
+} */
+
+/* #navbar{
+    height: 60px;
+    background-color: black;
+    color: white;
+}
+#logo{
+    color: #f08804;
+    font-size: 25px;
+}
+button{
+    background-color: #f08804;
+}
+a{
+    margin-right: 200px;
+} */
+/* .contentbox {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+}
+footer{
+    height:60px;
+    background-color: black;
+} */ 
+
+/* div{
+    height: 100px;
+    width: 100px;
+    background-image: url("kvm1.jpg");
+    background-size: cover;
+    position:inherit;
+    left:0px;
+    top:50px;
+} */
+
+/* .kvm{
+    background-color: pink;
+    display: flex;
+    justify-content: space-evenly;
+}
+li{
+    list-style-type: none;
+    background-color: aqua;
+}
+#outer{
+    height: 400px;
+    width: 400px;
+    background-color: rgb(57, 57, 149);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#inner{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(223, 98, 175);
+    align-self:self-start;
+}  */
+
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+} */
+/* @media(max-width: 300px)
+{
+    div{
+        background-color: green;
+    }
+}
+@media(min-width: 300px) and (max-width:400px)
+{
+    div{
+        background-color: pink;
+    }
+}
+@media(min-width:400px) and (max-width: 600px)
+{
+    div{
+        background-color: red;
+    }
+}
+@media(min-width:600px)
+{
+    div{
+        background-color: blue;
+    }
+} */
+div{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 20px solid rgb(59, 59, 236);
+    border-top: 20px solid pink;
+    animation-name: ani;
+      animation: ani 2s ease-in 1s infinite ;
+}
+@keyframes ani{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
